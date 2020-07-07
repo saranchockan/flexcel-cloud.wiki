@@ -6,7 +6,9 @@
 ## Modals
 
 # Handsontable API
-## Height and Width auto resizing 
+## Height and Width resizing 
+### Constraints
+### Workaround
 
 # Document Event Listeners 
 ## On Load
