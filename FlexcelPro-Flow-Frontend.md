@@ -1,8 +1,9 @@
 # React
-The
+## State
 
 # React Bootstrap
-## State
+## Tabs
+## Modals
 
 # Handsontable API
 ## Height and Width auto resizing 
@@ -11,5 +12,3 @@ The
 ## On Load
 ## On Resize
 ## Keydown Events
-
-# Modals
