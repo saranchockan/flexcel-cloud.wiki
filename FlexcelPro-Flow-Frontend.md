@@ -13,6 +13,7 @@ Ensures that user does not accidentally delete a tab. Cannot delete tab on 'Ente
 ## Height and Width resizing 
 ### Constraints
 ### Workaround
+`setFlowHeightAndWidth()`
 
 # Document Event Listeners 
 ## On Load
