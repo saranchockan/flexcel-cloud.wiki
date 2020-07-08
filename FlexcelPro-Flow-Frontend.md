@@ -4,6 +4,10 @@
 # React Bootstrap
 ## Tabs
 ## Modals
+### Rename Tab Modal
+Allows user to rename current tab name
+### Delete Tab Warning Modal
+Ensures that user does not accidentally delete a tab. Cannot delete tab on 'Enter' (more precaution)
 
 # Handsontable API
 ## Height and Width resizing 
