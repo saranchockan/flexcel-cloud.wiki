@@ -4,5 +4,4 @@ For authentication, the authentication service Auth0 will be used. In order to c
 
 [The video that was used to set up Auth0](https://www.youtube.com/watch?v=MqczHS3Z2bc&t=293s). It includes setting up environmental variables, modifying index.js, and using Auth0 hooks to set up Login, Logout, and authentication state. 
 
-[This](https://auth0.com/docs/quickstart/spa/vanillajs/01-login) has information on accessing the authentication state. 
-[This](https://auth0.com/docs/libraries/auth0-single-page-app-sdk) has information on the log in and log out functions. 
+[This](https://auth0.com/docs/quickstart/spa/vanillajs/01-login) has information on accessing the authentication state, and [this](https://auth0.com/docs/libraries/auth0-single-page-app-sdk) has information on the log in and log out functions. 
